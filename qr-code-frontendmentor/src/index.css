@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+
+
+  --white: hsl(0, 0%, 100%);
+  --slate-300: hsl(212, 45%, 89%);
+  --slate-500: hsl(216, 15%, 48%);
+  --slate-900: hsl(218, 44%, 22%);
+  --color-blue:rgb(54,133,255);
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+
+  width: 100vw;
+  height: 100vh;
+  background: var(--slate-300);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+}
